@@ -28,7 +28,7 @@
   /* Variables para formularios */
   --form-radio: 10px;
   --form-alto: 40px;
-  --form-fuente: 0.82rem;
+  --form-fuente: 13.12px;
   --form-fondo: var(--fondo-claro);
   --form-borde: 1.5px solid color-mix(in srgb, var(--color5) 20%, transparent 80%);
   --form-sombra: 0 0 0 3px rgba(187, 117, 20, 0.08);
@@ -668,7 +668,7 @@ address {
   justify-content: center;
   gap: 8px;
   font-family: 'Roboto', sans-serif;
-  font-size: 0.78rem;
+  font-size: 12.48px;
   font-weight: 500;
   letter-spacing: 0.02em;
   padding: 12px 28px;
@@ -728,7 +728,7 @@ address {
 
 /* --- Header --- */
 .btn-header {
-  font-size: 0.82rem;
+  font-size: 13.12px;
   padding: 8px 20px;
   background: transparent;
   color: var(--color1);
@@ -742,7 +742,7 @@ address {
 }
 
 .btn-header i {
-  font-size: 0.95rem;
+  font-size: 15.2px;
   transition: transform 0.25s ease;
 }
 
@@ -753,7 +753,7 @@ address {
 /* --- Solo Icono --- */
 .btn-icono {
   padding: 6px 10px;
-  font-size: 1.6rem;
+  font-size: 25.6px;
   color: var(--color1);
   border: none;
   background: transparent;
@@ -765,7 +765,7 @@ address {
 
 /* --- Enlace --- */
 .btn-enlace {
-  font-size: 0.78rem;
+  font-size: 12.48px;
   padding: 0;
   border: none;
   background: transparent;
@@ -795,7 +795,7 @@ address {
   .btn-primario,
   .btn-cancelar {
     padding: 10px 24px;
-    font-size: 0.7rem;
+    font-size: 11.2px;
   }
 }
 
@@ -830,7 +830,7 @@ address {
 
 #menu nav li a {
   padding: 5px 13px;
-  font-size: 0.82rem;
+  font-size: 13.12px;
   font-weight: 500;
   letter-spacing: 0.02em;
   color: var(--color5);
@@ -868,7 +868,7 @@ address {
    6. INICIO
    ============================================================ */
 #inicio {
-  padding-top: 3rem;
+  padding-top: 48px;
   padding-bottom: 0;
 }
 
@@ -903,7 +903,7 @@ address {
     linear-gradient(to right, rgba(19, 31, 51, 0.94), rgba(40, 68, 115, 0.72) 45%, rgba(40, 68, 115, 0.15) 85%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0px, rgba(255, 255, 255, 0.035) 1px, transparent 1px, transparent 42px),
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0px, rgba(255, 255, 255, 0.035) 1px, transparent 1px, transparent 42px);
-  padding-left: 2rem;
+  padding-left: 32px;
 }
 
 .carousel-title {
@@ -923,7 +923,7 @@ address {
   border: 1px solid var(--borde-suave);
   z-index: 9;
   margin-top: -50px;
-  padding: 1rem 1.5rem !important;
+  padding: 16px 24px !important;
 }
 
 .resumen-logo {
@@ -936,14 +936,14 @@ address {
 }
 
 .resumen-label {
-  font-size: 0.72rem;
+  font-size: 11.52px;
   font-weight: 500;
   letter-spacing: 0.04em;
   color: var(--texto-secundario);
 }
 
 .resumen-numero {
-  font-size: 2rem;
+  font-size: 32px;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--color1);
@@ -971,19 +971,19 @@ address {
 
 @media screen and (max-width: 767px) {
   .carousel-title {
-    font-size: 1.6rem;
+    font-size: 25.6px;
     line-height: 1.25;
     margin-bottom: 10px !important;
   }
 
   .carousel-description {
-    font-size: 0.82rem;
+    font-size: 13.12px;
     line-height: 1.4;
     max-width: 100%;
   }
 
   .carousel-overlay .antetitulo {
-    font-size: 0.62rem;
+    font-size: 9.92px;
     margin-bottom: 8px;
   }
 
@@ -1007,11 +1007,11 @@ address {
   }
 
   .carousel-title {
-    font-size: 1.3rem;
+    font-size: 20.8px;
   }
 
   .carousel-description {
-    font-size: 0.76rem;
+    font-size: 12.16px;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     overflow: hidden;
@@ -1032,7 +1032,7 @@ address {
    7. SISTEMA DE TÍTULOS
    ============================================================ */
 .antetitulo {
-  font-size: 1.2rem;
+  font-size: 19.2px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1042,7 +1042,7 @@ address {
   align-items: center;
 }
 
-.antetitulo--bloque {
+.antetitulo-bloque {
   display: block;
 }
 
@@ -1052,7 +1052,7 @@ address {
 }
 
 .titulo-seccion {
-  font-size: 0.875rem;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -1061,7 +1061,7 @@ address {
   color: var(--titulo-color, var(--color5));
 }
 
-.titulo-seccion--principal {
+.titulo-seccion-principal {
   --titulo-color: var(--color1);
 }
 
@@ -1070,8 +1070,8 @@ address {
    ============================================================ */
 #nosotros {
   background-color: var(--color4);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 .nosotros-texto {
@@ -1102,8 +1102,8 @@ address {
   background-color: var(--fondo-claro);
   border-top: 1px solid var(--borde-suave);
   border-bottom: 1px solid var(--borde-suave);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 .servicio-card {
@@ -1183,7 +1183,7 @@ address {
 
 /* Título: sin cambio de tamaño en hover (evita saltos de layout) */
 .servicio-card-title {
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 700;
   margin-bottom: 0;
   letter-spacing: -0.01em;
@@ -1202,7 +1202,7 @@ address {
 
 /* Botón: colapsado en reposo, se despliega en hover */
 .servicio-card-tag {
-  font-size: 0.7rem;
+  font-size: 11.2px;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1282,7 +1282,7 @@ address {
   }
 
   .servicio-card-title {
-    font-size: 0.95rem;
+    font-size: 15.2px;
   }
 }
 
@@ -1291,8 +1291,8 @@ address {
    ============================================================ */
 #clientes {
   background-color: var(--color4);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 .carousel-clientes {
@@ -1380,20 +1380,15 @@ address {
   .clientes-marquee-cell img { padding: 15px !important; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .clientes-marquee-track {
-    animation: none;
-    transform: none;
-  }
-}
+
 /* ============================================================
    11. SECCIÓN CONTACTO
    ============================================================ */
 #contactanos {
   background-color: var(--color4);
   border-top: 1px solid var(--borde-suave);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 .contacto-img-wrapper {
@@ -1425,7 +1420,7 @@ address {
 
 .contacto-subtitulo {
   color: var(--texto-secundario);
-  font-size: 0.85rem;
+  font-size: 13.6px;
   line-height: 1.45;
   max-width: 480px;
   margin: 0 auto;
@@ -1465,7 +1460,7 @@ address {
   }
 
   .contacto-subtitulo {
-    font-size: 0.82rem;
+    font-size: 13.12px;
   }
 }
 
@@ -1482,7 +1477,7 @@ address {
   width: 100%;
   height: var(--form-alto);                       /* 40px */
   font-family: 'Roboto', sans-serif;
-  font-size: var(--form-fuente);                  /* 0.82rem */
+  font-size: var(--form-fuente);                  /* 13.12px */
   font-weight: 500;
   color: var(--color5);
   background: var(--form-fondo);
@@ -1548,7 +1543,7 @@ address {
 }
 
 .input-style label i {
-  font-size: 0.9rem;
+  font-size: 14.4px;
   opacity: 0.7;
   transition: opacity 0.2s ease;
 }
@@ -1590,11 +1585,11 @@ address {
 /* ---------- Mensaje de error ---------- */
 .input-style-error {
   display: none;
-  font-size: 0.72rem;
+  font-size: 11.52px;
   color: var(--color6);
-  padding-left: 0.25rem;
+  padding-left: 4px;
   font-weight: 500;
-  margin-top: 0.25rem;
+  margin-top: 4px;
 }
 
 /* ---------- Estado inválido ---------- */
@@ -1617,12 +1612,12 @@ address {
 /* ---------- Responsive ---------- */
 @media screen and (max-width: 480px) {
   .input-style label {
-    font-size: 0.78rem;
+    font-size: 12.48px;
   }
 
   .input-style input,
   .input-style textarea {
-    font-size: 0.78rem;
+    font-size: 12.48px;
   }
 
   .input-style textarea {
@@ -1642,8 +1637,8 @@ address {
 }
 
 .footer-header {
-  gap: 2rem;
-  margin-bottom: 2rem;
+  gap: 32px;
+  margin-bottom: 32px;
 }
 
 .footer-logo {
@@ -1658,7 +1653,7 @@ address {
 }
 
 .footer-redes {
-  gap: 1rem;
+  gap: 16px;
 }
 
 .footer-redes .footer-social-link {
@@ -1672,7 +1667,7 @@ address {
   border: 1px solid rgba(255, 255, 255, 0.25);
   transition: all 0.3s ease;
   text-decoration: none;
-  font-size: 1.1rem;
+  font-size: 17.6px;
 }
 
 .footer-redes .footer-social-link:hover {
@@ -1691,7 +1686,7 @@ address {
 .footer-contacto-item i {
   color: var(--dorado-claro);
   min-width: 28px;
-  font-size: 1.2rem;
+  font-size: 19.2px;
   margin-right: 12px;
 }
 
@@ -1699,7 +1694,7 @@ address {
   color: rgba(255, 255, 255, 0.8);
   text-decoration: none;
   transition: color 0.25s ease;
-  font-size: 0.95rem;
+  font-size: 15.2px;
 }
 
 .footer-contacto-link:hover {
@@ -1709,7 +1704,7 @@ address {
 .footer-contacto-item address {
   color: rgba(255, 255, 255, 0.75);
   line-height: 1.7;
-  font-size: 0.9rem;
+  font-size: 14.4px;
 }
 
 .mapa-container {
@@ -1749,7 +1744,7 @@ address {
 
 #footer small {
   color: rgba(255, 255, 255, 0.5);
-  font-size: 0.75rem;
+  font-size: 12px;
   letter-spacing: 0.02em;
 }
 
@@ -1758,7 +1753,7 @@ address {
   .footer-header {
     justify-content: center;
     text-align: center;
-    gap: 1.5rem;
+    gap: 24px;
   }
 
   .footer-logo {
@@ -1777,7 +1772,7 @@ address {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 1.5rem;
+    gap: 24px;
   }
 
   .footer-redes {
@@ -1805,11 +1800,11 @@ address {
   .footer-redes .footer-social-link {
     width: 38px;
     height: 38px;
-    font-size: 1rem;
+    font-size: 16px;
   }
 
   .footer-contacto-item {
-    font-size: 0.9rem;
+    font-size: 14.4px;
   }
 
   .mapa-container {
@@ -1822,7 +1817,7 @@ address {
    14. MODALES
    ============================================================ */
 .modal-personalizado .modal-title {
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 700;
   color: var(--color5);
   letter-spacing: -0.01em;
@@ -1844,7 +1839,7 @@ address {
 /* Media queries de modales */
 @media screen and (max-width: 480px) {
   .modal-personalizado .modal-title {
-    font-size: 0.95rem;
+    font-size: 15.2px;
   }
 }
 
@@ -1872,16 +1867,16 @@ address {
 }
 
 #modalServicio .modal-title {
-  font-size: 1.25rem;
+  font-size: 20px;
   color: var(--color1);
 }
 
 #modalServicio .modal-body h4 {
-  font-size: 1.15rem;
+  font-size: 18.4px;
 }
 
 #modalServicio .modal-body h5 {
-  font-size: 1rem;
+  font-size: 16px;
   position: relative;
   padding-bottom: 8px;
 }
@@ -1899,7 +1894,7 @@ address {
 }
 
 #modalServicio .modal-body p {
-  font-size: 0.9rem;
+  font-size: 14.4px;
 }
 
 #modalServicio .list-unstyled li {
@@ -1919,7 +1914,7 @@ address {
 }
 
 #modalServicio .list-unstyled div {
-  font-size: 0.88rem;
+  font-size: 14.08px;
 }
 
 .alert-servicio-info {
@@ -1934,18 +1929,18 @@ address {
 
 /* Responsive modal servicios */
 @media screen and (max-width: 767px) {
-  #modalServicio .modal-title { font-size: 1.1rem; }
-  #modalServicio .modal-body h4 { font-size: 1rem; }
-  #modalServicio .modal-body h5 { font-size: 0.9rem; }
-  #modalServicio .list-unstyled div { font-size: 0.82rem; }
+  #modalServicio .modal-title { font-size: 17.6px; }
+  #modalServicio .modal-body h4 { font-size: 16px; }
+  #modalServicio .modal-body h5 { font-size: 14.4px; }
+  #modalServicio .list-unstyled div { font-size: 13.12px; }
   .modal-servicio-imagen img { height: 200px; }
 }
 
 @media screen and (max-width: 480px) {
-  #modalServicio .modal-title { font-size: 1rem; }
-  #modalServicio .modal-body h4 { font-size: 0.95rem; }
-  #modalServicio .modal-body h5 { font-size: 0.85rem; }
-  #modalServicio .list-unstyled div { font-size: 0.78rem; }
+  #modalServicio .modal-title { font-size: 16px; }
+  #modalServicio .modal-body h4 { font-size: 15.2px; }
+  #modalServicio .modal-body h5 { font-size: 13.6px; }
+  #modalServicio .list-unstyled div { font-size: 12.48px; }
   .modal-servicio-imagen img { height: 160px; }
 }
 
@@ -1986,7 +1981,7 @@ address {
 }
 
 .login-titulo {
-  font-size: 1rem;
+  font-size: 16px;
   font-weight: 700;
   color: var(--color5);
   letter-spacing: -0.01em;
@@ -1998,7 +1993,7 @@ address {
   align-items: center;
   gap: 14px;
   color: color-mix(in srgb, var(--color5) 50%, var(--color4) 50%);
-  font-size: 0.72rem;
+  font-size: 11.52px;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -2184,7 +2179,7 @@ address {
 .toast-personalizado.toast-advertencia { color: #ffc023; }
 
 .toast-icono {
-  font-size: 1.3rem;
+  font-size: 20.8px;
   margin-top: 2px;
   color: currentColor;
 }
@@ -2194,14 +2189,14 @@ address {
 }
 
 .toast-titulo {
-  font-size: 0.85rem;
+  font-size: 13.6px;
   font-weight: 700;
   color: var(--color5);
   letter-spacing: -0.01em;
 }
 
 .toast-mensaje {
-  font-size: 0.78rem;
+  font-size: 12.48px;
   color: var(--texto-secundario);
   line-height: 1.4;
 }
@@ -2210,7 +2205,7 @@ address {
   background: transparent;
   border: none;
   color: var(--texto-secundario);
-  font-size: 0.85rem;
+  font-size: 13.6px;
   line-height: 1;
   padding: 2px;
   cursor: pointer;
@@ -2292,7 +2287,7 @@ address {
 }
 
 .notificacion-icono i {
-  font-size: 1.1rem;
+  font-size: 17.6px;
   line-height: 1;
   display: flex;
   align-items: center;
@@ -2325,7 +2320,7 @@ address {
   }
 
   #configuracion h1 {
-    font-size: 1.3rem;
+    font-size: 20.8px;
   }
 }
 
@@ -2336,8 +2331,8 @@ address {
   background-color: var(--fondo-claro);
   border-top: 1px solid var(--borde-suave);
   border-bottom: 1px solid var(--borde-suave);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 .stat-card {
@@ -2345,7 +2340,7 @@ address {
   border: 1px solid var(--borde-suave);
   border-top: 4px solid var(--color1);
   border-radius: 10px;
-  padding: 2rem 1rem 1.5rem;
+  padding: 32px 16px 24px;
   position: relative;
   overflow: hidden;
   transition: var(--transicion-larga);
@@ -2376,9 +2371,9 @@ address {
 }
 
 .stat-icono {
-  font-size: 2.2rem;
+  font-size: 35.2px;
   color: var(--color6);
-  margin-bottom: 0.75rem;
+  margin-bottom: 12px;
   transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   display: inline-block;
 }
@@ -2388,12 +2383,12 @@ address {
 }
 
 .stat-numero {
-  font-size: 2.6rem;
+  font-size: 41.6px;
   font-weight: 700;
   letter-spacing: -0.03em;
   color: var(--color1);
   line-height: 1.1;
-  margin-bottom: 0.25rem;
+  margin-bottom: 4px;
   transition: color 0.3s ease;
   display: inline-block;
 }
@@ -2404,7 +2399,7 @@ address {
 
 .stat-label {
   color: var(--texto-secundario);
-  font-size: 0.72rem;
+  font-size: 11.52px;
   font-weight: 500;
   letter-spacing: 0.04em;
 }
@@ -2423,29 +2418,29 @@ address {
 /* Media queries estadísticas */
 @media screen and (max-width: 767px) {
   .stat-card {
-    padding: 1.5rem 0.75rem 1.25rem;
+    padding: 24px 12px 20px;
   }
 
   .stat-icono {
-    font-size: 1.8rem;
+    font-size: 28.8px;
   }
 
   .stat-numero {
-    font-size: 2rem;
+    font-size: 32px;
   }
 
   .stat-label {
-    font-size: 0.68rem;
+    font-size: 10.88px;
   }
 }
 
 @media screen and (max-width: 480px) {
   .stat-numero {
-    font-size: 1.7rem;
+    font-size: 27.2px;
   }
 
   .stat-icono {
-    font-size: 1.5rem;
+    font-size: 24px;
   }
 }
 
@@ -2469,8 +2464,8 @@ address {
   background-color: transparent;
   border-top: 1px solid var(--borde-suave);
   border-bottom: 1px solid var(--borde-suave);
-  padding-top: 3rem;
-  padding-bottom: 3rem;
+  padding-top: 48px;
+  padding-bottom: 48px;
 }
 
 /* --- Logo ISO --- */
@@ -2489,10 +2484,10 @@ address {
 
 /* --- Texto con barra de acento roja --- */
 .certificacion-texto {
-  font-size: 1.15rem;
+  font-size: 18.4px;
   line-height: 1.75;
   color: var(--texto-secundario);
-  padding-left: 1.5rem;
+  padding-left: 24px;
   border-left: 3px solid var(--color6);
 }
 
@@ -2507,10 +2502,10 @@ address {
   .certificacion-logo { max-width: 150px; }
 
   .certificacion-texto {
-    font-size: 0.95rem;
+    font-size: 15.2px;
     text-align: center;
     padding-left: 0;
-    padding-top: 1rem;
+    padding-top: 16px;
     border-left: none;
     border-top: 3px solid var(--color6);
   }
@@ -2518,7 +2513,7 @@ address {
 
 @media screen and (max-width: 480px) {
   .certificacion-logo { max-width: 130px; }
-  .certificacion-texto { font-size: 0.88rem; }
+  .certificacion-texto { font-size: 14.08px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
