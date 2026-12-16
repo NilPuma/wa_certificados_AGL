@@ -515,7 +515,7 @@ const serviciosData = {
   // ============================================================
   'recuperacion-mantenimiento-cucharones': {
     titulo: 'Recuperación y Mantenimiento de Cucharones',
-    imagen: '/img/servicios/11.jpg',
+    imagen: '/img/servicios/11.jpeg',
     posicionImagen: 'center 35%',
     contenido: `
 
