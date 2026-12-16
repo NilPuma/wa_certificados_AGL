@@ -5,12 +5,12 @@
    ============================================================ */
 :root {
   /* Paleta de colores */
-  --color1: #284473;
-  --color2: #131F33;
-  --color3: #bb7514;
+  --color1: #1F3656;
+  --color2: #1F3656;
+  --color3: #ed9110;
   --color4: #FFFFFF;
   --color5: #16202E;
-  --color6: #CC0000;
+  --color6: #f02424;
   --color7: #F0F2F5;
 
   /* Transiciones */
@@ -21,7 +21,7 @@
   --borde-suave: color-mix(in srgb, var(--color5) 15%, transparent 85%);
   --texto-secundario: color-mix(in srgb, var(--color5) 60%, var(--color4) 40%);
   --fondo-claro: color-mix(in srgb, var(--color4) 97%, var(--color1) 3%);
-  --dorado-claro: color-mix(in srgb, var(--color6) 80%, white);
+  --dorado-claro: color-mix(in srgb, var(--color3) 80%, white);
   --overlay-oscuro: rgba(19, 31, 51, 0.95);
   --overlay-medio: rgba(40, 68, 115, 0.72);
 
@@ -654,10 +654,7 @@ address {
   color: var(--dorado-claro);
 }
 
-.text-rojo {
-  color: var(--color6);
-  font-weight: 700;
-}
+
 
 /* ============================================================
    4. SISTEMA DE BOTONES
@@ -878,7 +875,7 @@ address {
 
 .carousel-header .carousel-cell {
   width: 100%;
-  height: 620px;
+  height: 800px;
   margin-right: 0 !important;
   position: relative;
 }
@@ -907,9 +904,13 @@ address {
 }
 
 .carousel-title {
+  font-size: 3rem;
   font-weight: 700;
   line-height: 1.12;
   color: var(--color4);
+}
+.realse{
+  color: #BBC2CC;
 }
 
 .carousel-description {
@@ -921,8 +922,9 @@ address {
   background-color: var(--color4);
   box-shadow: 0 20px 50px rgba(19, 31, 51, 0.14);
   border: 1px solid var(--borde-suave);
+  border-radius: 10px;
   z-index: 9;
-  margin-top: -50px;
+  margin-top: -100px;
   padding: 1rem 1.5rem !important;
 }
 
@@ -1031,20 +1033,18 @@ address {
 /* ============================================================
    7. SISTEMA DE TÍTULOS
    ============================================================ */
+
 .antetitulo {
-  font-size: 1.2rem;
+  font-size: 30px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--color6);
+  color: #1F3656;
   margin-bottom: 6px;
   display: inline-flex;
   align-items: center;
 }
 
-.antetitulo--bloque {
-  display: block;
-}
 
 .titulo-seccion {
   font-size: 0.875rem;
@@ -1084,12 +1084,6 @@ address {
   object-fit: cover;
 }
 
-.seccion-nosotros .antetitulo {
-  display: block;
-  text-align: center;
-  width: 100%;
-}
-
 /* ============================================================
    9. SECCIÓN SERVICIOS (GRID)
    ============================================================ */
@@ -1106,14 +1100,14 @@ address {
   background-size: cover;
   background-position: center;
   overflow: hidden;
-  border-radius: 4px;
+  border-radius: 15px;
   min-height: 240px;
   aspect-ratio: 4 / 3;
   cursor: pointer;
   transition: var(--transicion-larga);
   border: 2px solid var(--borde-suave);
   border-left-width: 5px;
-  border-left-color: var(--color1);
+  border-left-color: var(--color3);
 }
 
 .servicio-card-img {
@@ -1130,7 +1124,7 @@ address {
 .servicio-card:hover {
   transform: translateY(-6px);
   box-shadow: 0 20px 50px rgba(19, 31, 51, 0.25);
-  border-left-color: var(--color3);
+  border-left-color: var(--color6);
 }
 
 .servicio-card-overlay {
@@ -1282,7 +1276,7 @@ address {
 }
 
 /* ============================================================
-   10. CARRUSEL DE CLIENTES
+   10. CARRUSEL CONTINUO DE CLIENTES
    ============================================================ */
 #clientes {
   background-color: var(--color4);
@@ -1290,96 +1284,91 @@ address {
   padding-bottom: 3rem;
 }
 
-.carousel-clientes .flickity-viewport {
-  min-height: 130px;
+.carousel-clientes {
+  width: 100%;
   overflow: hidden;
+  position: relative;
+  padding: 8px 0;
 }
 
-.carousel-clientes .carousel-cell {
-  width: 200px;
-  height: 200px;
-  margin-right: 10px;
-  background-color: transparent;
-  transition: transform 0.4s ease, opacity 0.4s ease;
-  opacity: 0.5;
+.carousel-clientes {
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.carousel-clientes.is-dragging {
+  cursor: grabbing;
+}
+
+.clientes-marquee-track {
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 18px;
+  padding-right: 18px;
+  width: max-content;
+  animation: desplazar-clientes 36s linear infinite;
+  will-change: transform;
+}
+
+.clientes-marquee-cell {
+  box-sizing: border-box;
+  flex: 0 0 200px;
+  width: 200px;
+  height: 150px;
+  margin: 0 !important;
+  opacity: 1 !important;
+  transform: none !important;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
 
-.carousel-clientes .carousel-cell.is-selected {
-  opacity: 1;
-  transform: scale(1.08);
+.clientes-marquee-cell:hover {
+  border-color: var(--color1) !important;
+  box-shadow: 0 8px 22px rgba(19, 31, 51, 0.12);
 }
 
-.carousel-clientes .carousel-cell:hover {
-  transform: scale(1.12);
-  opacity: 1;
-}
-
-.carousel-clientes .carousel-cell img {
-  width: 75%;
-  height: auto;
+.clientes-marquee-cell img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  padding: 22px !important;
   object-fit: contain;
-  filter: grayscale(60%);
-  transition: filter 0.4s ease, transform 0.4s ease;
-  padding: 15px;
+  filter: grayscale(35%);
+  transition: filter 0.25s ease, transform 0.25s ease;
 }
 
-.carousel-clientes .carousel-cell:hover img {
+.clientes-marquee-cell:hover img {
   filter: grayscale(0%);
-  transform: scale(1.05);
+  transform: scale(1.04);
 }
 
-.carousel-clientes .flickity-prev-next-button {
-  display: none !important;
+@keyframes desplazar-clientes {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
-.flickity-page-dots {
-  bottom: -30px;
-}
-
-.flickity-page-dots .dot {
-  background: var(--color1);
-  opacity: 0.25;
-  border-radius: 50%;
-  width: 8px;
-  height: 8px;
-  transition: opacity 0.3s ease, background 0.3s ease;
-}
-
-.flickity-page-dots .dot.is-selected {
-  opacity: 1;
-  background: var(--color6);
-}
-
-/* Media queries de clientes */
 @media screen and (max-width: 767px) {
-  .carousel-clientes .carousel-cell {
-    width: 150px;
-    height: 150px;
-    margin-right: 15px;
+  .clientes-marquee-track { gap: 14px; padding-right: 14px; }
+  .clientes-marquee-cell {
+    flex-basis: 160px;
+    width: 160px;
+    height: 125px;
   }
-
-  .carousel-clientes .carousel-cell img {
-    width: 70%;
-    padding: 12px;
-  }
+  .clientes-marquee-cell img { padding: 18px !important; }
 }
 
 @media screen and (max-width: 480px) {
-  .carousel-clientes .carousel-cell {
-    width: 130px;
-    height: 130px;
-    margin-right: 10px;
+  .clientes-marquee-track { gap: 12px; padding-right: 12px; }
+  .clientes-marquee-cell {
+    flex-basis: 140px;
+    width: 140px;
+    height: 110px;
   }
-
-  .carousel-clientes .carousel-cell img {
-    width: 70%;
-    padding: 10px;
-  }
+  .clientes-marquee-cell img { padding: 15px !important; }
 }
+
 
 /* ============================================================
    11. SECCIÓN CONTACTO
@@ -1671,8 +1660,7 @@ address {
 }
 
 .footer-redes .footer-social-link:hover {
-  border-color: var(--color6);
-  background: var(--color6);
+  background: var(--color1);
   color: var(--color4);
   transform: translateY(-3px);
 }
@@ -2008,20 +1996,6 @@ address {
 }
 
 /* ============================================================
-   16. SCROLL REVEAL
-   ============================================================ */
-.reveal.reveal-ready {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-
-.reveal.reveal-ready.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* ============================================================
    17. MENÚ MÓVIL
    ============================================================ */
 #mainContent {
@@ -2144,12 +2118,6 @@ address {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  .reveal.reveal-ready {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
 }
 
@@ -2538,4 +2506,388 @@ address {
 
 @media (prefers-reduced-motion: reduce) {
   .certificacion-logo { transition: none; }
+}
+
+/* ================================================================== COBERTURA AREQUIPA-LIMA */
+/* ==================================================
+   1. SECCIÓN Y DECORACIÓN
+   ================================================== */
+
+.agl-cobertura {
+    --cobertura-azul: #154b72;
+    --cobertura-tinta: #10283f;
+    --cobertura-celeste: #04a6d5;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(44px, 6vw, 76px) 0;
+    color: var(--cobertura-tinta);
+    background:
+        radial-gradient(
+            ellipse at 0% 85%,
+            #e8f5fd,
+            transparent 55%
+        ),
+        #fff;
+}
+
+.agl-cobertura::before,
+.agl-cobertura::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 650px;
+    aspect-ratio: 1;
+    border: 1px solid rgb(4 166 213 / 8%);
+    border-radius: 50%;
+    box-shadow: 0 0 0 65px rgb(4 166 213 / 3%);
+    pointer-events: none;
+}
+
+.agl-cobertura::before {
+    top: -480px;
+    right: -180px;
+}
+
+.agl-cobertura::after {
+    bottom: -430px;
+    left: -250px;
+}
+
+/* ==================================================
+   2. ENCABEZADO
+   ================================================== */
+
+.agl-cobertura .cobertura-encabezado {
+    max-width: 710px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.agl-cobertura .cobertura-etiqueta {
+    display: inline-block;
+    padding: 6px 13px;
+    margin-bottom: 12px;
+    border-radius: 30px;
+    color: #006b8e;
+    background: #e0f5fc;
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.agl-cobertura .cobertura-encabezado h2 {
+    position: static;
+    margin: 0;
+    color: var(--cobertura-tinta);
+    font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+}
+
+.agl-cobertura .cobertura-encabezado h2 span {
+    color: #007da5;
+}
+
+.agl-cobertura .cobertura-encabezado > p {
+    margin: 12px 0 0;
+    color: #50687c;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+/* ==================================================
+   3. PRESENTACIÓN DEL MAPA
+   ================================================== */
+
+.agl-cobertura .cobertura-mapa {
+    position: relative;
+    isolation: isolate;
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 12px 18px 0;
+    text-align: center;
+}
+
+/* Resplandor suave detrás del PNG */
+.agl-cobertura .cobertura-mapa::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 12% 0 15%;
+    border-radius: 50%;
+    background: radial-gradient(
+        ellipse,
+        rgb(4 166 213 / 12%),
+        transparent 70%
+    );
+}
+
+.agl-cobertura .cobertura-mapa img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 12px rgb(21 75 114 / 12%));
+    transition: transform .45s ease;
+}
+
+.agl-cobertura .cobertura-mapa figcaption {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 8px 12px;
+    border: 1px solid #dcecf5;
+    border-radius: 30px;
+    color: var(--cobertura-azul);
+    background: #fff;
+    box-shadow: 0 5px 16px rgb(21 75 114 / 5%);
+    font-size: .74rem;
+    font-weight: 650;
+}
+
+.agl-cobertura .cobertura-mapa figcaption > span {
+    flex: 0 0 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--cobertura-celeste);
+}
+
+/* ==================================================
+   4. CONTENIDO DE ASESORÍA
+   ================================================== */
+
+.agl-cobertura .cobertura-contenido {
+    max-width: 430px;
+    margin-inline: auto;
+}
+
+.agl-cobertura .cobertura-subtitulo {
+    margin: 0 0 10px;
+    color: var(--color1);
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.agl-cobertura .cobertura-contenido h3 {
+    position: static;
+    margin: 0;
+    color: var(--cobertura-tinta);
+    font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.025em;
+}
+
+.agl-cobertura .cobertura-contenido h3 span {
+    display: block;
+    margin-top: 3px;
+    color: var(--color1);
+}
+
+.agl-cobertura .cobertura-descripcion {
+    margin: 14px 0 20px;
+    color: #50687c;
+    font-size: .88rem;
+    line-height: 1.7;
+}
+
+/* ==================================================
+   5. TARJETAS DE PRECIO Y DURACIÓN
+   ================================================== */
+
+.agl-cobertura .cobertura-datos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.agl-cobertura .cobertura-dato {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 15px 12px;
+    border: 1px solid #deebf3;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 6px 20px rgb(21 75 114 / 5%);
+    transition:
+        transform .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.agl-cobertura .cobertura-icono {
+    display: grid;
+    flex: 0 0 36px;
+    height: 36px;
+    place-items: center;
+    border-radius: 10px;
+    color: #007da5;
+    background: #eaf8fd;
+}
+
+.agl-cobertura .cobertura-icono svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.agl-cobertura .cobertura-dato-etiqueta {
+    display: block;
+    margin-bottom: 3px;
+    color: #536b7e;
+    font-size: .68rem;
+    line-height: 1.3;
+}
+
+.agl-cobertura .cobertura-dato strong {
+    display: block;
+    color: var(--cobertura-azul);
+    font-size: 1.1rem;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.agl-cobertura .cobertura-dato strong small {
+    font-size: .72rem;
+    font-weight: 500;
+}
+
+/* ==================================================
+   6. BOTÓN
+   ================================================== */
+
+.agl-cobertura .cobertura-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 43px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    color: #fff;
+    background: #007da5;
+    box-shadow: 0 6px 16px rgb(0 125 165 / 15%);
+    font-size: 16px;
+    font-weight: 750;
+    text-decoration: none;
+    transition:
+        background-color .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.agl-cobertura .cobertura-boton > span {
+    font-size: 1.1rem;
+    transition: transform .25s ease;
+}
+
+.agl-cobertura .cobertura-boton:focus-visible {
+    outline: 2px solid #007da5;
+    outline-offset: 4px;
+}
+
+.agl-cobertura .cobertura-nota {
+    margin: 9px 0 0;
+    color: #587083;
+    font-size: .73rem;
+}
+
+/* ==================================================
+   7. INTERACCIONES
+   ================================================== */
+
+@media (hover: hover) {
+    .agl-cobertura .cobertura-mapa:hover img {
+        transform: translateY(-5px);
+    }
+
+    .agl-cobertura .cobertura-dato:hover {
+        transform: translateY(-3px);
+        border-color: #8ad0e6;
+        box-shadow: 0 10px 24px rgb(21 75 114 / 10%);
+    }
+
+    .agl-cobertura .cobertura-boton:hover {
+        transform: translateY(-2px);
+        color: #fff;
+        background: #006687;
+        box-shadow: 0 10px 22px rgb(0 125 165 / 22%);
+    }
+
+    .agl-cobertura .cobertura-boton:hover > span {
+        transform: translate(2px, -2px);
+    }
+}
+
+/* ==================================================
+   8. RESPONSIVE Y MOVIMIENTO REDUCIDO
+   ================================================== */
+
+@media (max-width: 767.98px) {
+    .agl-cobertura .cobertura-mapa {
+        max-width: 310px;
+    }
+
+    .agl-cobertura .cobertura-mapa img {
+        max-height: 340px;
+    }
+
+    .agl-cobertura .cobertura-contenido {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 359.98px) {
+    .agl-cobertura .cobertura-datos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .agl-cobertura .cobertura-mapa img,
+    .agl-cobertura .cobertura-dato,
+    .agl-cobertura .cobertura-boton,
+    .agl-cobertura .cobertura-boton > span {
+        transition: none;
+        transform: none !important;
+    }
+}
+
+
+/* ========================================ESTILOS WHATSAPP FLOTANTE======================================= */
+.float{
+	position:fixed;
+	width:60px;
+	height:60px;
+	bottom:30px;
+	right:20px;
+	background-color:#25d366;
+	color:#FFF;
+	border-radius:50px;
+	text-align:center;
+    font-size:30px;
+	box-shadow: 2px 2px 3px #999;
+    z-index:100;
+    padding-top: 8px;
+}
+.float:hover {
+	text-decoration: none;
+	color: #25d366;
+    background-color:#fff;
 }

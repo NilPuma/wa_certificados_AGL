@@ -4,7 +4,7 @@
 
 document.addEventListener('DOMContentLoaded', function () {
   inicializarCarruseles();
-  inicializarScrollReveal();
+  inicializarAOS();
   inicializarContadores();
   inicializarModalServicios();
   inicializarMenuMovil();
@@ -17,63 +17,68 @@ document.addEventListener('DOMContentLoaded', function () {
 // CARRUSELES (FLICKITY)
 // ============================================================
 function inicializarCarruseles() {
-  if (typeof Flickity === 'undefined') return;
-
-  new Flickity('.carousel-header', {
-    cellAlign: 'center',
-    contain: true,
-    wrapAround: true,
-    autoPlay: 4000,
-    prevNextButtons: false,
-    pageDots: true,
-    pauseAutoPlayOnHover: false,
-    percentPosition: false,
-    draggable: true
-  });
-
-  new Flickity('.carousel-clientes', {
-    cellAlign: 'center',
-    contain: true,
-    wrapAround: true,
-    autoPlay: 3000,
-    prevNextButtons: true,
-    pageDots: false,
-    groupCells: 1,
-    freeScroll: false,
-    friction: 0.8,
-    selectedAttraction: 0.1,
-    adaptiveHeight: true,
-    pauseAutoPlayOnHover: true
-  });
-}
-
-// ============================================================
-// EFECTO DE REVELADO AL HACER SCROLL
-// ============================================================
-function inicializarScrollReveal() {
-  var revealEls = document.querySelectorAll('.reveal');
-  if (!revealEls.length) return;
-
-  if (!('IntersectionObserver' in window)) {
-    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-    return;
+  if (typeof Flickity !== 'undefined') {
+    var carruselInicio = document.querySelector('.carousel-header');
+    if (carruselInicio) {
+      new Flickity(carruselInicio, {
+        cellAlign: 'center',
+        contain: true,
+        wrapAround: true,
+        autoPlay: 4000,
+        prevNextButtons: false,
+        pageDots: true,
+        pauseAutoPlayOnHover: false,
+        percentPosition: false,
+        draggable: true
+      });
+    }
   }
 
-  revealEls.forEach(function (el) { el.classList.add('reveal-ready'); });
+  inicializarCarruselClientesContinuo();
+}
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {
-    threshold: 0.15,
-    rootMargin: '0px 0px -50px 0px'
+function inicializarCarruselClientesContinuo() {
+  var carrusel = document.querySelector('.carousel-clientes');
+  if (!carrusel || carrusel.dataset.continuoInicializado === 'true') return;
+
+  var tarjetas = Array.from(carrusel.children);
+  if (!tarjetas.length) return;
+
+  carrusel.dataset.continuoInicializado = 'true';
+  carrusel.setAttribute('aria-label', 'Logotipos de nuestros clientes');
+  carrusel.setAttribute('role', 'region');
+
+  var pista = document.createElement('div');
+  pista.className = 'clientes-marquee-track';
+
+  tarjetas.forEach(function (tarjeta) {
+    tarjeta.classList.add('clientes-marquee-cell');
+    pista.appendChild(tarjeta);
   });
 
-  revealEls.forEach(function (el) { observer.observe(el); });
+  tarjetas.forEach(function (tarjeta) {
+    var copia = tarjeta.cloneNode(true);
+    copia.setAttribute('aria-hidden', 'true');
+    copia.querySelectorAll('img').forEach(function (imagen) {
+      imagen.setAttribute('alt', '');
+    });
+    pista.appendChild(copia);
+  });
+
+  carrusel.appendChild(pista);
+}
+// ============================================================
+// ANIMACIONES AOS
+// ============================================================
+function inicializarAOS() {
+  if (typeof AOS === 'undefined') return;
+
+  AOS.init({
+    duration: 700,
+    once: false,
+    offset: 80,
+    easing: 'ease-out-cubic'
+  });
 }
 
 // ============================================================

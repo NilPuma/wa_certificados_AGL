@@ -28,6 +28,7 @@ const listarPersonas = async (req, res) => {
     res.status(500).json({ error: 'Internal Server Error' });
   }
 };
+
 const listarUsuarios = async (req, res) => {
   try {
     const usuarios = await model.listarUsuarios();

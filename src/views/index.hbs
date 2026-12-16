@@ -1,3 +1,4 @@
+
 {{!-- Vista principal de inicio --}}
 <div>
   <!-- ==================== HEADER ==================== -->
@@ -86,16 +87,16 @@
   <div id="mainContent">
 
     <!-- ==================== SECCIÓN INICIO ==================== -->
-    <section id="inicio" class="seccion-inicio pt-5 mt-2">
+    <section id="inicio" class="pt-5 mt-2">
       <div class="position-relative">
 
         <!-- Carrusel de imágenes -->
         <div class="carousel-header">
-          <div class="carousel-cell">
-            <img src="/img/1.jfif" alt="Imagen 1" class="carousel-img">
+          {{!-- <div class="carousel-cell">
+            <img src="/img/1.png" alt="Imagen 1" class="carousel-img">
           </div>
           <div class="carousel-cell">
-            <img src="/img/2.jpg" alt="Imagen 2" class="carousel-img">
+            <img src="/img/2.png" alt="Imagen 2" class="carousel-img">
           </div>
           <div class="carousel-cell">
             <img src="/img/3.jpg" alt="Imagen 3" class="carousel-img">
@@ -104,21 +105,24 @@
             <img src="/img/4.jpg" alt="Imagen 4" class="carousel-img">
           </div>
           <div class="carousel-cell">
-            <img src="/img/5.jfif" alt="Imagen 5" class="carousel-img">
+            <img src="/img/5.png" alt="Imagen 5" class="carousel-img">
+          </div> --}}
+          <div class="carousel-cell">
+            <img src="/img/6.png" alt="Imagen 5" class="carousel-img">
           </div>
         </div>
 
         <!-- Overlay con texto -->
-        <div class="carousel-overlay reveal">
+        <div class="carousel-overlay reveal" data-aos="fade-down">
           <div class="container-lg">
             <div class="row">
               <div class="col-lg-6">
-                <span class="antetitulo text-dorado-claro">AGL INTEGRITY S.A.C.</span>
-                <h2 class="carousel-title display-4 fw-bold mb-3">
-                  Ingeniería y Cumplimiento con <span class="text-rojo">INTEGRIDAD Y PRECISIÓN</span>
+                {{!-- <span class="txt-agl-inicio">AGL INTEGRITY</span> --}}
+                <h2 class="carousel-title  fw-bold mb-3">
+                  Ingeniería de alto nivel, integridad <span class="realse">PROFESIONAL Y EXCELENCIA</span>
                 </h2>
-                <p class="carousel-description lead mb-0">
-                  Soluciones integrales en ingeniería, integridad mecánica, permisos y certificaciones para los sectores energético, minero e hidrocarburos.
+                <p class="carousel-description mb-0">
+                  Ingeniería especializada, con soluciones de certificación para impulsar la seguridad y el cumplimiento en los diferntes sectores de la industria.
                 </p>
               </div>
             </div>
@@ -130,7 +134,7 @@
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-11 col-lg-10">
-            <div class="resumen shadow-lg rounded-4 px-3 py-4 position-relative reveal">
+            <div class="resumen shadow-lg rounded-4 px-3 py-4 position-relative reveal" data-aos="fade-up">
               <div class="row g-4 align-items-center text-center">
 
                 <!-- Primer grupo: CLIENTES + PROYECTOS -->
@@ -138,13 +142,13 @@
                   <div class="row g-3">
                     <div class="col-6">
                       <p class="resumen-label text-uppercase small mb-1">CLIENTES</p>
-                      <p class="resumen-numero display-5 fw-bold mb-1">198</p>
+                      <p class="resumen-numero display-5 fw-bold mb-1">+30</p>
                       <p class="resumen-descripcion small">Satisfechos</p>
                     </div>
                     <div class="col-6">
-                      <p class="resumen-label text-uppercase small mb-1">PROYECTOS</p>
-                      <p class="resumen-numero display-5 fw-bold mb-1">43</p>
-                      <p class="resumen-descripcion small">Certificados</p>
+                      <p class="resumen-label text-uppercase small mb-1">ACTIVOS</p>
+                      <p class="resumen-numero display-5 fw-bold mb-1">+1000</p>
+                      <p class="resumen-descripcion small">Inspecionados</p>
                     </div>
                   </div>
                 </div>
@@ -159,11 +163,11 @@
                   <div class="row g-3">
                     <div class="col-6">
                       <p class="resumen-label text-uppercase small mb-1">EXPERIENCIA</p>
-                      <p class="resumen-numero display-5 fw-bold mb-1">+10</p>
+                      <p class="resumen-numero display-5 fw-bold mb-1">+5</p>
                       <p class="resumen-descripcion small">Años</p>
                     </div>
                     <div class="col-6">
-                      <p class="resumen-label text-uppercase small mb-1">EFICIENCIA</p>
+                      <p class="resumen-label text-uppercase small mb-1">NORMATIVA</p>
                       <p class="resumen-numero display-5 fw-bold mb-1">100%</p>
                       <p class="resumen-descripcion small">Cumplimiento</p>
                     </div>
@@ -182,35 +186,35 @@
       <div class="container">
 
         <div class="text-center mb-4">
-          <span class="antetitulo antetitulo--bloque">Sobre la empresa</span>
+          <span class="antetitulo ">Sobre la empresa</span>
         </div>
 
         <!-- Quienes Somos -->
         <div class="row align-items-center mb-5 reveal">
-          <div class="col-lg-6 mb-4 mb-lg-0">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
             <h3 class="titulo-seccion titulo-seccion--principal fw-bold mb-4">QUIENES SOMOS</h3>
             <p class="nosotros-texto lh-lg">
-              <strong>AGL INTEGRITY S.A.C.</strong> es una empresa peruana especializada en la gestión técnica de permisos, certificaciones y estudios de integridad para los sectores <strong>energético, minero e hidrocarburos</strong>. Conocemos de cerca las exigencias regulatorias de estas industrias en el Perú, y trabajamos junto a nuestros clientes para que sus proyectos avancen sin contratiempos administrativos ni técnicos.
+              <strong>AGL INTEGRITY</strong> es una empresa fundada en 2021. Trabajamos para que los activos de nuestros clientes operen de forma segura, confiable y por más tiempo. Somos un organismo de inspección arequipeño dedicado a la integridad mecánica. Evaluamos su condición real y entregamos información técnica sólida para la toma de decisiones.
             </p>
             <p class="nosotros-texto lh-lg">
-              Nuestro equipo está conformado por ingenieros y especialistas con experiencia directa en campo, lo que nos permite entender los desafíos operativos reales de cada proyecto y no solo su parte documentaria. Esa combinación de conocimiento técnico y experiencia normativa es lo que nos distingue en el mercado.
+              Nuestra trayectoria comenzó en la inspección de cisternas para el transporte de materiales peligrosos, un rubro donde el margen de error no existe. Ahí consolidamos una forma de trabajo basada en normas nacionales e internacionales, procedimientos documentados y personal calificado. Ese mismo estándar lo aplicamos hoy en día en los sectores Oil &amp; Gas, metalmecánica, minería y energía.
             </p>
           </div>
-          <div class="col-lg-6">
-            <img src="/img/imagen-nosotros-1.png" alt="Quienes Somos" class="nosotros-imagen w-100 rounded-4 shadow">
+          <div class="col-lg-6 text-end" data-aos="fade-left">
+            <img src="/img/nosotros.jpeg" alt="Quienes Somos" width="80%" class="nosotros-imagen  rounded-4 shadow">
           </div>
         </div>
 
-        <div class="text-center mb-4">
-          <span class="antetitulo antetitulo--bloque">Hacia dónde vamos</span>
-        </div>
+        {{!-- <div class="text-center mb-4">
+          <span class="antetitulo antetitulo-bloque">Hacia dónde vamos</span>
+        </div> --}}
 
         <!-- Misión y Visión -->
         <div class="row align-items-center reveal">
-          <div class="col-lg-6 mb-4 mb-lg-0">
-            <img src="/img/imagen-nosotros-2.jpg" alt="Misión y Visión" class="nosotros-imagen w-100 rounded-4 shadow">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <img src="/img/mision.jpeg" alt="Misión y Visión" class="nosotros-imagen w-100 rounded-4 shadow">
           </div>
-          <div class="col-lg-6">
+          <div class="col-lg-6" data-aos="fade-left">
             <h3 class="titulo-seccion titulo-seccion--principal fw-bold mb-3">MISIÓN</h3>
             <p class="nosotros-texto lh-lg mb-4">
               Brindar a las empresas del sector energético, minero e hidrocarburos servicios de ingeniería e integridad mecánica que reduzcan sus riesgos operativos y les permitan cumplir con la normativa vigente en el Perú de manera ágil y confiable. Cada proyecto que asumimos busca un mismo resultado: precisión técnica entregada a tiempo.
@@ -229,149 +233,147 @@
     <!-- ==================== SECCIÓN SERVICIOS ==================== -->
     <section id="servicios" class="seccion-servicios py-5 overflow-hidden">
       <div class="">
-        <div class="text-center mb-5 reveal">
+        <div class="text-center mb-5 reveal" data-aos="fade-up">
           <span class="antetitulo justify-content-center">Lo que hacemos</span>
           <h2 class="titulo-seccion fw-bold">Nuestros Servicios</h2>
         </div>
 
         <div class="row g-4 mx-0">
-
-          <!-- Servicio 1: Integridad de Recipientes a Presión -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 1: Integridad Mecánica de Recipientes a Presión -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-up">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/0.jpg" alt="Integridad de Recipientes a Presión" class="servicio-card-img">
+              <img src="/img/servicios/1.jpeg" alt="Integridad Mecánica de Recipientes a Presión" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Integridad de Recipientes a Presión</h4>
+                <h4 class="servicio-card-title">Integridad Mecánica de Recipientes a Presión</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="integridad-recipientes-presion" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 2: Integridad de Tuberías y Ductos -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 2: Integridad Mecánica de Tuberías Industriales -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-right">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/1.jpg" alt="Integridad de Tuberías y Ductos" class="servicio-card-img">
+              <img src="/img/servicios/2.jpeg" alt="Integridad Mecánica de Tuberías Industriales" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Integridad de Tuberías y Ductos</h4>
+                <h4 class="servicio-card-title">Integridad Mecánica de Tuberías Industriales</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="integridad-tuberias-ductos" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 3: Ensayo por Ultrasonido Convencional (UT y UTG) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 3: Ensayos No Destructivos Convencionales -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-up">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/2.jpg" alt="Ensayo por Ultrasonido Convencional (UT y UTG)" class="servicio-card-img">
+              <img src="/img/servicios/3.jpeg" alt="Ensayos No Destructivos Convencionales" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Ensayo por Ultrasonido Convencional (UT y UTG)</h4>
+                <h4 class="servicio-card-title">Ensayos No Destructivos Convencionales</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="ultrasonido-convencional" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 4: Ensayo por Ultrasonido Avanzado (PAUT y TOFD) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 4: Ensayos No Destructivos Avanzados -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-left">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/3.jpg" alt="Ensayo por Ultrasonido Avanzado (PAUT y TOFD)" class="servicio-card-img">
+              <img src="/img/servicios/4.jpeg" alt="Ensayos No Destructivos Avanzados" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Ensayo por Ultrasonido Avanzado (PAUT y TOFD)</h4>
+                <h4 class="servicio-card-title">Ensayos No Destructivos Avanzados</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="ultrasonido-avanzado" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 5: Prueba de Hermeticidad (LT) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 5: Pruebas de Hermeticidad y Presión -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-up">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/4.jpg" alt="Prueba de Hermeticidad (LT)" class="servicio-card-img">
+              <img src="/img/servicios/5.jpeg" alt="Pruebas de Hermeticidad y Presión" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Prueba de Hermeticidad (LT)</h4>
+                <h4 class="servicio-card-title">Pruebas de Hermeticidad y Presión</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="prueba-hermeticidad" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 6: Ensayo por Tintes Penetrantes (PT) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 6: Lavado Industrial -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-up">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/5.jpg" alt="Ensayo por Tintes Penetrantes (PT)" class="servicio-card-img">
+              <img src="/img/servicios/6.jpeg" alt="Lavado Industrial" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Ensayo por Tintes Penetrantes (PT)</h4>
-                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="tintes-penetrantes" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Servicio 7: Ensayo por Partículas Magnéticas (MT) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
-            <div class="servicio-card h-100">
-              <img src="/img/servicios/6.jpg" alt="Ensayo por Partículas Magnéticas (MT)" class="servicio-card-img">
-              <div class="servicio-card-overlay"></div>
-              <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Ensayo por Partículas Magnéticas (MT)</h4>
-                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="particulas-magneticas" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Servicio 8: Ensayo Visual y Videoscopía (VT) -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
-            <div class="servicio-card h-100">
-              <img src="/img/servicios/7.jpg" alt="Ensayo Visual y Videoscopía (VT)" class="servicio-card-img">
-              <div class="servicio-card-overlay"></div>
-              <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Ensayo Visual y Videoscopía (VT)</h4>
-                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="ensayo-visual" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Servicio 9: Inspección de Recubrimientos -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
-            <div class="servicio-card h-100">
-              <img src="/img/servicios/8.jpg" alt="Inspección de Recubrimientos" class="servicio-card-img">
-              <div class="servicio-card-overlay"></div>
-              <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Inspección de Recubrimientos</h4>
-                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="inspeccion-recubrimientos" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Servicio 10: Mantenimiento y Reparaciones -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
-            <div class="servicio-card h-100">
-              <img src="/img/servicios/9.jpg" alt="Mantenimiento y Reparaciones" class="servicio-card-img">
-              <div class="servicio-card-overlay"></div>
-              <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Mantenimiento y Reparaciones</h4>
-                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="mantenimiento-reparaciones" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Servicio 11: Limpieza Industrial -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
-            <div class="servicio-card h-100">
-              <img src="/img/servicios/10.jpg" alt="Limpieza Industrial" class="servicio-card-img">
-              <div class="servicio-card-overlay"></div>
-              <div class="servicio-card-content">
-                <h4 class="servicio-card-title">Limpieza Industrial</h4>
+                <h4 class="servicio-card-title">Lavado Industrial</h4>
                 <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="limpieza-industrial" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
               </div>
             </div>
           </div>
 
-          <!-- Servicio 12: Asesoramiento Normativo -->
-          <div class="col-12 col-sm-6 col-lg-3 reveal">
+          <!-- Servicio 7: Calificación de Procedimientos y Soldadores (Homologación) -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-right">
             <div class="servicio-card h-100">
-              <img src="/img/servicios/11.jpg" alt="Asesoramiento Normativo" class="servicio-card-img">
+              <img src="/img/servicios/7.jpeg" alt="Calificación de Procedimientos y Soldadores (Homologación)" class="servicio-card-img">
+              <div class="servicio-card-overlay"></div>
+              <div class="servicio-card-content">
+                <h4 class="servicio-card-title">Calificación de Procedimientos y Soldadores (Homologación)</h4>
+                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="calificacion-procedimientos-soldadores" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Servicio 8: Reparación y Mantenimiento Industrial -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-right">
+            <div class="servicio-card h-100">
+              <img src="/img/servicios/8.jpeg" alt="Reparación y Mantenimiento Industrial" class="servicio-card-img">
+              <div class="servicio-card-overlay"></div>
+              <div class="servicio-card-content">
+                <h4 class="servicio-card-title">Reparación y Mantenimiento Industrial</h4>
+                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="mantenimiento-reparaciones" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Servicio 9: Granallado, Epoxicado e Inspección de Recubrimientos -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-up">
+            <div class="servicio-card h-100">
+              <img src="/img/servicios/9.jpeg" alt="Granallado, Epoxicado e Inspección de Recubrimientos" class="servicio-card-img">
+              <div class="servicio-card-overlay"></div>
+              <div class="servicio-card-content">
+                <h4 class="servicio-card-title">Granallado, Epoxicado e Inspección de Recubrimientos</h4>
+                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="inspeccion-recubrimientos" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Servicio 10: Memorias de Cálculo Estructural -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-left">
+            <div class="servicio-card h-100">
+              <img src="/img/servicios/10.jpeg" alt="Memorias de Cálculo Estructural" class="servicio-card-img">
+              <div class="servicio-card-overlay"></div>
+              <div class="servicio-card-content">
+                <h4 class="servicio-card-title">Memorias de Cálculo Estructural</h4>
+                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="memorias-calculo-estructural" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Servicio 11: Recuperación y Mantenimiento de Cucharones -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-left">
+            <div class="servicio-card h-100">
+              <img src="/img/servicios/11.jpeg" alt="Recuperación y Mantenimiento de Cucharones" class="servicio-card-img">
+              <div class="servicio-card-overlay"></div>
+              <div class="servicio-card-content">
+                <h4 class="servicio-card-title">Recuperación y Mantenimiento de Cucharones</h4>
+                <button type="button" class="servicio-card-tag btn btn-enlace" data-servicio="recuperacion-mantenimiento-cucharones" data-bs-toggle="modal" data-bs-target="#modalServicio">Conocer más</button>
+              </div>
+            </div>
+          </div>
+          <!-- Servicio 12: Asesoramiento Normativo -->
+          <div class="col-12 col-sm-6 col-lg-3 reveal" data-aos="fade-left">
+            <div class="servicio-card h-100">
+              <img src="/img/servicios/12.jpg" alt="Asesoramiento Normativo" class="servicio-card-img">
               <div class="servicio-card-overlay"></div>
               <div class="servicio-card-content">
                 <h4 class="servicio-card-title">Asesoramiento Normativo</h4>
@@ -379,7 +381,6 @@
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </section>
@@ -387,7 +388,7 @@
     <!-- ==================== SECCIÓN CERTIFICACIONES ==================== -->
     <section id="certificaciones" class="seccion-certificaciones py-5">
       <div class="container">
-        <div class="row align-items-center justify-content-center g-4 g-lg-5 reveal">
+        <div class="row align-items-center justify-content-center g-4 g-lg-5 reveal" data-aos="fade-up">
 
           <!-- Columna izquierda: logo ISO -->
           <div class="col-12 col-md-4 col-lg-3 text-center">
@@ -409,34 +410,31 @@
     <!-- ==================== SECCIÓN CLIENTES ==================== -->
     <section id="clientes" class="seccion-clientes py-5 overflow-hidden">
       <div class="">
-        <div class="text-center mb-5 reveal">
+        <div class="text-center mb-5 reveal" data-aos="fade-down">
           <span class="antetitulo justify-content-center">Confían en nosotros</span>
           <h2 class="titulo-seccion fw-bold">Nuestros Principales Clientes</h2>
         </div>
         <div class="carousel-clientes">
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-1.png" alt="Cliente 1" class="cliente-logo">
+            <img src="/img/clientes/cliente1.png" alt="Cliente 1" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-2.png" alt="Cliente 2" class="cliente-logo">
+            <img src="/img/clientes/cliente2.png" alt="Cliente 2" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-3.png" alt="Cliente 3" class="cliente-logo">
+            <img src="/img/clientes/cliente3.png" alt="Cliente 3" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-4.png" alt="Cliente 4" class="cliente-logo">
+            <img src="/img/clientes/cliente4.png" alt="Cliente 4" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-5.png" alt="Cliente 5" class="cliente-logo">
+            <img src="/img/clientes/cliente5.png" alt="Cliente 5" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-6.png" alt="Cliente 6" class="cliente-logo">
+            <img src="/img/clientes/cliente6.png" alt="Cliente 6" class="cliente-logo">
           </div>
           <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-7.png" alt="Cliente 7" class="cliente-logo">
-          </div>
-          <div class="carousel-cell border border-2 rounded-3 d-flex align-items-center justify-content-center p-3 mx-2">
-            <img src="/img/clientes/logo-de-clientes-8.png" alt="Cliente 8" class="cliente-logo">
+            <img src="/img/clientes/cliente7.png" alt="Cliente 7" class="cliente-logo">
           </div>
         </div>
       </div>
@@ -445,47 +443,47 @@
     <!-- ==================== SECCIÓN ESTADÍSTICAS ==================== -->
     <section id="estadisticas" class="seccion-estadisticas py-5">
       <div class="container">
-        <div class="text-center mb-5 reveal">
+        <div class="text-center mb-5 reveal" data-aos="fade-down">
           <span class="antetitulo justify-content-center">Nuestra trayectoria en cifras</span>
           <h2 class="titulo-seccion fw-bold">Resultados que nos respaldan</h2>
         </div>
 
         <div class="row g-4 justify-content-center">
           <!-- Stat 1: Clientes -->
-          <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="col-6 col-md-4 col-lg-3 reveal" data-aos="fade-up">
             <div class="stat-card text-center h-100">
               <div class="stat-icono">
                 <i class="bi bi-people-fill"></i>
               </div>
-              <p class="stat-numero" data-contador="198" data-sufijo="+">0</p>
+              <p class="stat-numero" data-contador="30" data-sufijo="+">0</p>
               <p class="stat-label text-uppercase small mb-0">Clientes satisfechos</p>
             </div>
           </div>
 
           <!-- Stat 2: Proyectos -->
-          <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="col-6 col-md-4 col-lg-3 reveal" data-aos="fade-up">
             <div class="stat-card text-center h-100">
               <div class="stat-icono">
                 <i class="bi bi-clipboard2-check-fill"></i>
               </div>
-              <p class="stat-numero" data-contador="43" data-sufijo="+">0</p>
-              <p class="stat-label text-uppercase small mb-0">Proyectos certificados</p>
+              <p class="stat-numero" data-contador="1000" data-sufijo="+">0</p>
+              <p class="stat-label text-uppercase small mb-0">Activos Inspeccionados</p>
             </div>
           </div>
 
           <!-- Stat 3: Experiencia -->
-          <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="col-6 col-md-4 col-lg-3 reveal" data-aos="fade-up">
             <div class="stat-card text-center h-100">
               <div class="stat-icono">
                 <i class="bi bi-award-fill"></i>
               </div>
-              <p class="stat-numero" data-contador="10" data-prefijo="+">0</p>
+              <p class="stat-numero" data-contador="5" data-prefijo="+">0</p>
               <p class="stat-label text-uppercase small mb-0">Años de experiencia</p>
             </div>
           </div>
 
           <!-- Stat 4: Cumplimiento -->
-          <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="col-6 col-md-4 col-lg-3 reveal" data-aos="fade-up">
             <div class="stat-card text-center h-100">
               <div class="stat-icono">
                 <i class="bi bi-patch-check-fill"></i>
@@ -498,20 +496,104 @@
       </div>
     </section>
 
+    <!-- Cobertura y Arequipa y Lima -->
+    <section class="agl-cobertura" aria-labelledby="cobertura-titulo">
+        <div class="container">
+
+            <!-- Encabezado -->
+            <div class="cobertura-encabezado">
+              <span class="antetitulo ">NUESTRA COBERTURA</span>
+                {{!-- <h2 id="cobertura-titulo">
+                    Constituye tu empresa.
+                    <span>Empieza con respaldo.</span>
+                </h2> --}}
+
+                <p>Desde Arequipa y Lima, brindamos servicios a empresas de todo el Perú.</p>
+            </div>
+
+            <div class="row g-4 g-lg-5 align-items-center justify-content-center">
+
+                <!-- Mapa -->
+                <div class="col-12 col-md-6 col-lg-5">
+                    <figure class="cobertura-mapa">
+                        <img
+                            src="img/coberturaAGL.png"
+                            alt="Mapa de cobertura de agl en Perú"
+                            width="600"
+                            height="720"
+                            loading="lazy">
+
+                        <figcaption>
+                            <span aria-hidden="true"></span>
+                            <marquee behavior="" direction="">Con especialistas en Arequipa y Lima para todo el PERÚ.</marquee>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Asesoría -->
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="cobertura-contenido">
+                        <h3>
+                            Ingeniería de alto nivel
+                            <span>respaldada por la excelencia y la confianza.</span>
+                        </h3>
+                        <div class="cobertura-datos mt-4">
+
+                            <!-- Precio -->
+                            <div class="cobertura-dato">
+                                <span class="cobertura-icono" aria-hidden="true">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </span>
+
+                                <div>
+                                    {{!-- <span class="cobertura-dato-etiqueta">Bases </span> --}}
+                                    <strong>AREQUIPA</strong>
+                                </div>
+                            </div>
+
+                            <!-- Duración -->
+                            <div class="cobertura-dato">
+                                <span class="cobertura-icono" aria-hidden="true">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </span>
+
+                                <div>
+                                    <strong>LIMA</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="text-center">
+                            <a class="btn btn-primario" href="#contacto">
+                                Contáctanos
+                            </a>
+                        </div>
+
+                        <p class="cobertura-nota">
+                            Especialistas a tu Servicio.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
     <!-- ==================== SECCIÓN CONTACTO ==================== -->
     <section id="contactanos" class="seccion-contacto">
       <div class="container">
         <div class="row align-items-center g-3 g-lg-4">
 
           <!-- Formulario -->
-          <div class="col-lg-7 reveal">
+          <div class="col-lg-7 reveal" data-aos="fade-right">
             <div class="contacto-card p-4">
               <div class="contacto-contenido pe-lg-4 text-center">
 
                 <!-- Cabecera del formulario -->
                 <div class="contacto-header mb-3">
-                  <span class="antetitulo antetitulo--bloque">Contacto</span>
-                  <h2 class="titulo-seccion">Hablemos de tu proyecto</h2>
+                  <span class="antetitulo antetitulo-bloque">CONTÁCTANOS</span>
                   <p class="contacto-subtitulo mx-auto">
                     <strong>¿Necesitas agilizar la obtención de un permiso o certificado para tu proyecto? Nuestro equipo de expertos está listo para brindarte una asesoría precisa y oportuna.</strong>
                   </p>
@@ -576,7 +658,6 @@
                   <!-- Botón de envío -->
                   <button type="button" class="btn btn-primario" id="btnEnviarSms">
                     <span>Enviar mensaje</span>
-                    <i class="bi bi-arrow-right"></i>
                   </button>
 
                 </form>
@@ -586,7 +667,7 @@
           </div>
 
           <!-- Imagen decorativa -->
-          <div class="col-lg-5 d-none d-lg-block reveal">
+          <div class="col-lg-5 d-none d-lg-block reveal" data-aos="fade-left">
             <div class="position-relative">
               <div class="contacto-img-wrapper mx-auto">
                 <img src="/img/contactanos.jpg" alt="Contacto AGL" class="contacto-img">
@@ -612,14 +693,14 @@
               <img src="/img/logo_AGL.png" alt="AGL Integrity Logo" class="footer-logo bg-white rounded p-2 shadow-sm">
 
               <!-- Redes Sociales y Nombre -->
-              <div class="d-flex flex-column align-items-center align-items-md-end text-md-end">
+              <div class="d-flex flex-column align-items-center">
                 <span class="fw-bold text-white mb-1">Nuestras redes sociales</span>
                 <div class="footer-redes d-flex gap-3 fs-5 mb-2">
-                  <a href="https://www.tiktok.com/foryou" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TikTok">
+                  <a href="https://www.tiktok.com/@aglingenieria.pe?_r=1&_t=ZS-9CHTEjhVGZs" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="TikTok">
                     <i class="bi bi-tiktok"></i>
                   </a>
-                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
-                    <i class="bi bi-instagram"></i>
+                  <a href="https://pe.linkedin.com/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+                    <i class="bi bi-linkedin"></i>
                   </a>
                   <a href="https://api.whatsapp.com/send/?phone=51991357785&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="WhatsApp">
                     <i class="bi bi-whatsapp"></i>
@@ -628,7 +709,7 @@
                     <i class="bi bi-facebook"></i>
                   </a>
                 </div>
-                <p class="fw-bold text-white mb-0 fs-6">"AGL INTEGRITY S.A.C."</p>
+                <p class="fw-bold text-white mb-0 fs-6">"AGL INTEGRITY"</p>
               </div>
             </div>
 
@@ -643,23 +724,32 @@
                    target="_blank" 
                    rel="noopener noreferrer" 
                    class="footer-contacto-link">
-                  (+51) 991 357 785
+                  (+51) 991357785
+                </a>
+              </div>
+              <div class="footer-contacto-item d-flex align-items-center mb-3">
+                <i class="bi bi-telephone-fill me-3"></i>
+                <a href="https://api.whatsapp.com/send?phone=+51986987700&text=Hola%21%20Quisiera%20m%C3%A1s%20informaci%C3%B3n:" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="footer-contacto-link">
+                  (+51) 986987700
                 </a>
               </div>
 
               <!-- Correo -->
               <div class="footer-contacto-item d-flex align-items-center mb-3">
                 <i class="bi bi-envelope-fill me-3"></i>
-                <a href="mailto:contacto@glintegrity.com.pe" class="footer-contacto-link">
-                  contacto@glintegrity.com.pe
+                <a href="mailto:contacto@aglintegrity.com.pe" class="footer-contacto-link">
+                  comercial@aglintegrity.com
                 </a>
               </div>
 
               <!-- Web -->
               <div class="footer-contacto-item d-flex align-items-center mb-3">
                 <i class="bi bi-globe me-3"></i>
-                <a href="https://www.glintegrity.com.pe" target="_blank" rel="noopener noreferrer" class="footer-contacto-link">
-                  www.glintegrity.com.pe
+                <a href="https://www.aglintegrity.com" target="_blank" rel="noopener noreferrer" class="footer-contacto-link">
+                  www.aglintegrity.com
                 </a>
               </div>
 
@@ -667,7 +757,7 @@
               <div class="footer-contacto-item d-flex mb-3">
                 <i class="bi bi-geo-alt-fill me-3 mt-1"></i>
                 <address class="mb-0">
-                  Calle Brazil I-1, Parque Industrial Rio Seco,<br>
+                  Calle Brasil Mz-J Lt-16, Parque Industrial APTASA,<br>
                   Cerro Colorado - Arequipa, Perú
                 </address>
               </div>
@@ -677,17 +767,9 @@
 
           <!-- Columna derecha: Mapa -->
           <div class="col-lg-5 ms-auto">
-            <div class="mapa-container border border-2 rounded-3 overflow-hidden shadow-sm" style="height: 250px;">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.123456789!2d-71.123456!3d-16.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sParque%20Industrial%20Rio%20Seco%2C%20Cerro%20Colorado%2C%20Arequipa!5e0!3m2!1ses-419!2spe!4v1700000000000!5m2!1ses-419!2spe" 
-                width="100%" 
-                height="100%" 
-                style="border:0;" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade"
-                title="Ubicación AGL Integrity - Arequipa">
-              </iframe>
+            <div class="mapa-container border border-2 rounded-3 overflow-hidden shadow-sm" style="height: 350px;">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1609.7058353532325!2d-71.58877176540689!3d-16.34606115158676!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x914237ea2d196517%3A0xda05a5f6f8ff810d!2sAGL%20INTEGRITY!5e0!3m2!1ses!2spe!4v1797287928207!5m2!1ses!2spe" 
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
           </div>
 
@@ -697,7 +779,7 @@
         <hr class="my-4 border-secondary">
         <div class="row">
           <div class="col-12 text-center pb-3">
-            <small>© 2026 - AGL INTEGRITY S.A.C. | Todos los derechos reservados</small>
+            <small>© 2026 - AGL INTEGRITY | Todos los derechos reservados</small>
           </div>
         </div>
       </div>
@@ -780,10 +862,13 @@
     </div>
   </div>
 
+  <!-- Whatwapp flotante -->
+  <a href="https://api.whatsapp.com/send?phone=+51991357785&text=Ho%21%20Quisiera%20m%C3%A1s%20informaci%C3%B3n:" class="float" target="_blank">
+      <i class="bi bi-whatsapp my-float"></i>
+  </a>
+
 </div>
 
 <!-- Scripts -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 <script src="/js/servicios-data.js"></script>
 <script src="/js/index.js"></script>
